@@ -1,0 +1,9 @@
+langChain
+langChain-ollama
+langChain-chroma
+streamlit
+pandas
+matplotlib
+plotly
+pillow
+altair
